@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2460-apply-operations-to-an-array](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/2460-apply-operations-to-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3884-first-matching-character-from-both-ends](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3884-first-matching-character-from-both-ends](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/3884-first-matching-character-from-both-ends) |
 ## Number Theory
 |  |
 | ------- |
