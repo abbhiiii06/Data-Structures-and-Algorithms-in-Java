@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0189-rotate-array) |
+| [0229-majority-element-ii](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0229-majority-element-ii) |
 | [0287-find-the-duplicate-number](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0485-max-consecutive-ones) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0349-intersection-of-two-arrays) |
 | [0922-sort-array-by-parity-ii](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0922-sort-array-by-parity-ii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -69,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0349-intersection-of-two-arrays) |
 | [0560-subarray-sum-equals-k](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0560-subarray-sum-equals-k) |
 | [1512-number-of-good-pairs](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/1512-number-of-good-pairs) |
@@ -170,11 +173,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0229-majority-element-ii) |
 | [1512-number-of-good-pairs](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/1512-number-of-good-pairs) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0229-majority-element-ii) |
 ## String Matching
 |  |
 | ------- |
