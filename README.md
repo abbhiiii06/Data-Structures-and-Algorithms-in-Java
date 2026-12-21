@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0035-search-insert-position) |
 | [0088-merge-sorted-array](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0088-merge-sorted-array) |
+| [0128-longest-consecutive-sequence](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0189-rotate-array) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0349-intersection-of-two-arrays) |
@@ -208,4 +210,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
