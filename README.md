@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0523-continuous-subarray-sum](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0643-maximum-average-subarray-i) |
+| [0713-subarray-product-less-than-k](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0713-subarray-product-less-than-k) |
 | [0922-sort-array-by-parity-ii](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0922-sort-array-by-parity-ii) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/1004-max-consecutive-ones-iii) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0349-intersection-of-two-arrays) |
 | [0633-sum-of-square-numbers](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0633-sum-of-square-numbers) |
+| [0713-subarray-product-less-than-k](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/1004-max-consecutive-ones-iii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Bit Manipulation
@@ -182,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0643-maximum-average-subarray-i) |
+| [0713-subarray-product-less-than-k](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/1004-max-consecutive-ones-iii) |
 ## Heap (Priority Queue)
 |  |
@@ -192,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0560-subarray-sum-equals-k) |
+| [0713-subarray-product-less-than-k](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0713-subarray-product-less-than-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/1004-max-consecutive-ones-iii) |
 ## Divide and Conquer
