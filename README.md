@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/3360-stone-removal-game) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/3925-concatenate-array-with-reverse) |
 ## Math
 |  |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/3895-count-digit-appearances) |
 ## String
 |  |
@@ -157,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
