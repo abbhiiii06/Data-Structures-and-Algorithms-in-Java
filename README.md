@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0189-rotate-array) |
+| [0209-minimum-size-subarray-sum](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0209-minimum-size-subarray-sum) |
 | [0229-majority-element-ii](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0229-majority-element-ii) |
 | [0287-find-the-duplicate-number](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0349-intersection-of-two-arrays) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0035-search-insert-position) |
+| [0209-minimum-size-subarray-sum](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0349-intersection-of-two-arrays) |
 | [0633-sum-of-square-numbers](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0633-sum-of-square-numbers) |
@@ -183,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0209-minimum-size-subarray-sum) |
 | [0643-maximum-average-subarray-i](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/1004-max-consecutive-ones-iii) |
@@ -193,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0209-minimum-size-subarray-sum) |
 | [0523-continuous-subarray-sum](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0713-subarray-product-less-than-k) |
