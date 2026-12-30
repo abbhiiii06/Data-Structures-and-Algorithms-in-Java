@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2295-replace-elements-in-an-array](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/2295-replace-elements-in-an-array) |
+| [2401-longest-nice-subarray](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/2401-longest-nice-subarray) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2460-apply-operations-to-an-array](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/2460-apply-operations-to-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0136-single-number) |
 | [0287-find-the-duplicate-number](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0287-find-the-duplicate-number) |
+| [2401-longest-nice-subarray](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/2401-longest-nice-subarray) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -189,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/1004-max-consecutive-ones-iii) |
+| [2401-longest-nice-subarray](https://github.com/abbhiiii06/Data-Structures-and-Algorithms-in-Java/tree/master/2401-longest-nice-subarray) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
